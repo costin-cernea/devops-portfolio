@@ -21,5 +21,5 @@ All projects are hosted on GitLab: [gitlab.com/devops-engineering-lab](https://g
 ---
 
 ## 📫 Contact
-- LinkedIn: *(adaugă link)*
-- Email: *(adaugă email)*
+- LinkedIn: *(www.linkedin.com/in/costin-cernea)*
+- Email: *(costinmatei.cernea@gmail.com)*
