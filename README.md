@@ -9,7 +9,8 @@ All projects are hosted on GitLab: [gitlab.com/devops-engineering-lab](https://g
 
 | # | Project | Description | Tech |
 |---|---------|-------------|------|
-| 01 | [CI Pipeline Demo](https://gitlab.com/devops-engineering-lab/ci-pipeline-demo) | Automated CI pipeline with build, test and lint stages | GitLab CI, Python, pytest, flake8 |
+| 01 | [CI Pipeline Demo](https://gitlab.com/devops-engineering-lab/01-ci-pipeline-demo) | Automated CI pipeline with build, test and lint stages | GitLab CI, Python, pytest, flake8 |
+| 02 | [Docker Image + GitLab Container Registry](https://gitlab.com/devops-engineering-lab/02-docker-container-registry) | Dockerized a static Nginx application and automated Docker image build and push to GitLab Container Registry | Docker, GitLab CI/CD, Nginx |
 
 ---
 
